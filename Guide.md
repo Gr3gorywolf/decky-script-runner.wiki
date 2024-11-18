@@ -12,7 +12,7 @@ The script launcher allows you to execute multiple scripts simultaneously. Imagi
 
 ### SideLoader  
 
-The **SideLoader** is an integrated tool that makes script management simple and accessible. It features a built-in editor powered by Monaco, where you can create, edit, and test your scripts with ease. You can launch the SideLoader by clicking the `<Icon>` button in the plugin menu. Once opened, the SideLoader displays the IP address where it’s running, so you can access it from a browser on any device connected to the same network. This functionality ensures you have a seamless environment for script development without leaving your Steam Deck.  
+The **SideLoader** is an integrated tool that makes script management simple and accessible. It features a built-in editor powered by Monaco, where you can create, edit, and test your scripts with ease. You can launch the SideLoader by clicking the <img height="15px" width="15px" src="https://github-production-user-asset-6210df.s3.amazonaws.com/26353631/387409006-a8da32d6-e172-46c2-b375-27ee1385de8a.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20241118%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20241118T221749Z&X-Amz-Expires=300&X-Amz-Signature=da7e9200956ede11677a7631a322d3168eb97cdb9c6dfe8ced09ccfa471bf959&X-Amz-SignedHeaders=host" /> button in the plugin menu. Once opened, the SideLoader displays the IP address where it’s running, so you can access it from a browser on any device connected to the same network. This functionality ensures you have a seamless environment for script development without leaving your Steam Deck.  
 
 ---
 
@@ -45,13 +45,13 @@ Some scripts require root access to perform advanced tasks, such as managing sys
 
 The Decky Script Runner supports several popular scripting languages, giving you flexibility in how you automate and develop on your Steam Deck.  
 
-- ![JavaScript](path/to/javascript-icon) **JavaScript (Node.js)**  
-- ![Python](path/to/python-icon) **Python**  
-- ![Lua](path/to/lua-icon) **Lua**  
-- ![Perl](path/to/perl-icon) **Perl**  
-- ![PHP](path/to/php-icon) **PHP**  
-- ![Bash](path/to/bash-icon) **Bash**  
-- ![Ruby](path/to/ruby-icon) **Ruby**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" />  **JavaScript (Node.js)**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" /> **Python**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/lua/lua-original.svg" /> **Lua**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/perl/perl-original.svg" /> **Perl**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" /> **PHP**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" /> **Bash**  
+- <img height="15px" width="15px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ruby/ruby-original.svg" /> **Ruby**  
 
 If your preferred language isn’t listed, you can submit a feature request by opening an issue, and it may be included in a future update.  
 
@@ -67,6 +67,3 @@ The plugin encourages collaboration by allowing users to share their scripts wit
 
 Debugging and monitoring scripts is made easy with the built-in log viewer. This tool allows you to view real-time output from your scripts, helping you identify issues and track their performance. The log viewer is also available within the SideLoader, ensuring you have all the tools you need to develop and manage scripts efficiently.  
 
----
-
-The Decky Script Runner is a powerful and user-friendly plugin that brings advanced scripting capabilities to the Steam Deck. Whether you're automating tasks, developing new solutions, or contributing to the community, this plugin opens up a world of possibilities. Dive in and start scripting today!  
